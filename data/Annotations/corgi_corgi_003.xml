@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<annotation>
+  <folder>Corgi</folder>
+  <filename>corgi_corgi_corgi_003.jpg</filename>
+  <size>
+    <width>960</width>
+    <height>720</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>Corgi</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>233</xmin>
+      <ymin>202</ymin>
+      <xmax>483</xmax>
+      <ymax>424</ymax>
+    </bndbox>
+  </object>
+</annotation>

@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<annotation>
+  <folder>Husky</folder>
+  <filename>husky_husky_husky_124.jpg</filename>
+  <size>
+    <width>301</width>
+    <height>320</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>Husky</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>17</xmin>
+      <ymin>3</ymin>
+      <xmax>300</xmax>
+      <ymax>318</ymax>
+    </bndbox>
+  </object>
+</annotation>

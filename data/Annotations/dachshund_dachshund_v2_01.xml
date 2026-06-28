@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<annotation>
+  <folder>Dachshund</folder>
+  <filename>dachshund_dachshund_dachshund_v2_01.jpg</filename>
+  <size>
+    <width>3525</width>
+    <height>2350</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>Dachshund</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>2153</xmin>
+      <ymin>355</ymin>
+      <xmax>2777</xmax>
+      <ymax>1776</ymax>
+    </bndbox>
+  </object>
+</annotation>
